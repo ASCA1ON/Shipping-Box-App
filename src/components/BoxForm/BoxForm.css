@@ -1,0 +1,92 @@
+.box-container {
+  margin-top: 3rem;
+  width: 100%;
+  justify-items: center;
+  align-items: center;
+}
+.box-form {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-bottom: 4px solid #0070ff;
+}
+
+.box-form h2 {
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #b1cfef;
+  outline: none;
+  box-shadow: 0 0 5px #b1cfef;
+}
+
+.form-group .color-picker {
+  border-radius: 0px;
+  padding: 0px;
+  height: 40px;
+  width: 100px;
+}
+
+.error-container {
+  min-height: 20px;
+}
+.error {
+  font-size: 12px;
+  color: #dc2626;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #0070ff;
+  color: white;
+  border: none;
+  font-size: 14px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: #00306f;
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+  .box-form {
+    padding: 16px;
+    margin: 8px;
+    max-width: 360px;
+  }
+
+  .box-form h2 {
+    font-size: 18px;
+  }
+}
